@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Terms of Service</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg: #0B0E14;
+    --bg-raised: #11151E;
+    --bg-panel: #0D1018;
+    --line: rgba(217,164,65,0.14);
+    --line-strong: rgba(217,164,65,0.28);
+    --brass: #D9A441;
+    --brass-soft: #E8C27A;
+    --steel: #5B8DB8;
+    --sage: #6FBF8B;
+    --text: #ECE8DE;
+    --text-dim: #9098A6;
+    --text-faint: #5C6373;
+    --display: 'Space Grotesk', sans-serif;
+    --body: 'Inter', sans-serif;
+    --mono: 'JetBrains Mono', monospace;
+  }
+  *{ margin:0; padding:0; box-sizing:border-box; }
+  body{
+    background:var(--bg); color:var(--text); font-family:var(--body); line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  body::before{
+    content:''; position:fixed; inset:0;
+    background-image: radial-gradient(circle at 18% 8%, rgba(91,141,184,0.10), transparent 38%),
+                       radial-gradient(circle at 85% 0%, rgba(217,164,65,0.08), transparent 42%);
+    pointer-events:none; z-index:0;
+  }
+  a{ color:inherit; text-decoration:none; }
+  :focus-visible{ outline:2px solid var(--brass); outline-offset:3px; border-radius:4px; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 32px; position:relative; z-index:1; }
+
+  header{ position:sticky; top:0; z-index:50; backdrop-filter:blur(10px); background:rgba(11,14,20,0.82); border-bottom:1px solid var(--line); }
+  nav{ display:flex; align-items:center; justify-content:space-between; padding:16px 32px; max-width:1180px; margin:0 auto; }
+  .logo{ display:flex; align-items:center; gap:10px; font-family:var(--display); font-weight:700; font-size:17px; }
+  .logo img{ width:30px; height:30px; border-radius:6px; }
+  .back-link{ font-family:var(--mono); font-size:13px; color:var(--text-dim); display:flex; align-items:center; gap:6px; }
+  .back-link:hover{ color:var(--brass-soft); }
+  .nav-links{ display:flex; gap:30px; font-size:14px; color:var(--text-dim); }
+  .nav-links a:hover{ color:var(--text); }
+  .nav-cta{ display:flex; align-items:center; gap:16px; }
+  .badge-btn{
+    font-family:var(--mono); font-size:13px; font-weight:500; letter-spacing:0.02em;
+    color:#15110A; background:linear-gradient(135deg, var(--brass-soft), var(--brass));
+    padding:10px 20px; display:inline-flex; align-items:center; gap:8px;
+    clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);
+    transition:transform .15s ease, box-shadow .15s ease; cursor:pointer; border:none;
+  }
+  .badge-btn:hover{ transform:translateY(-1px); box-shadow:0 6px 22px rgba(217,164,65,0.28); }
+  .badge-btn.ghost{ background:transparent; color:var(--text); border:1px solid var(--line-strong); box-shadow:none; }
+  .badge-btn.ghost:hover{ border-color:var(--brass); box-shadow:none; background:rgba(217,164,65,0.06); }
+
+  .doc-head{ padding:64px 0 36px; border-bottom:1px solid var(--line); margin-bottom:48px; }
+  .eyebrow{ font-family:var(--mono); font-size:12px; letter-spacing:0.18em; color:var(--steel); text-transform:uppercase; margin-bottom:16px; }
+  h1{ font-family:var(--display); font-size:38px; font-weight:700; letter-spacing:-0.01em; margin-bottom:14px; }
+  .doc-head p{ color:var(--text-dim); font-size:15.5px; max-width:560px; }
+  .updated{ font-family:var(--mono); font-size:12.5px; color:var(--text-faint); margin-top:18px; }
+
+  main{ padding-bottom:90px; }
+  section.clause{ margin-bottom:38px; }
+  section.clause h2{
+    font-family:var(--display); font-size:19px; font-weight:600; margin-bottom:12px;
+    display:flex; align-items:baseline; gap:10px;
+  }
+  section.clause h2 .num{ font-family:var(--mono); font-size:13px; color:var(--brass-soft); }
+  section.clause p{ color:var(--text-dim); font-size:15px; }
+  section.clause p + p{ margin-top:10px; }
+  .bot-name{ color:var(--text); font-weight:500; }
+
+  footer{ border-top:1px solid var(--line); padding:30px 0; }
+  .footer-row{ display:flex; justify-content:space-between; align-items:center; font-size:12.5px; color:var(--text-faint); flex-wrap:wrap; gap:10px; max-width:1180px; margin:0 auto; padding:0 32px; }
+  .footer-links{ display:flex; gap:20px; }
+  .footer-links a:hover{ color:var(--brass-soft); }
+
+  @media (max-width:600px){
+    .wrap, nav, .footer-row{ padding-left:20px; padding-right:20px; }
+    h1{ font-size:30px; }
+    .doc-head{ padding-top:44px; }
+    .nav-links{ display:none; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="logo">
+      <img id="nav-logo" src="logo.png" alt="">
+      <span id="nav-name">Bot</span>
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="index.html#modules">Modules</a>
+      <a href="index.html#commands">Commands</a>
+      <a href="index.html#deploy">Deploy</a>
+    </div>
+    <div class="nav-cta">
+      <a class="badge-btn ghost" id="support-link-nav" href="#" target="_blank" rel="noopener">Support Server</a>
+      <a class="badge-btn" id="invite-link-nav" href="#" target="_blank" rel="noopener">Add to Discord</a>
+    </div>
+  </nav>
+</header>
+
+<div class="wrap">
+  <div class="doc-head">
+    <div class="eyebrow">Legal &amp; Policies</div>
+    <h1>Terms of Service</h1>
+    <p>Terms of Service for using the <span class="bot-name">Zynrax</span> Discord Bot.</p>
+    <div class="updated" id="updated">Last Updated: 23 June 2026</div>
+  </div>
+
+  <main>
+    <section class="clause">
+      <h2><span class="num">01</span> Acceptance of Terms</h2>
+      <p>By using <span class="bot-name">Zynrax</span>, you agree to these Terms of Service. If you do not agree, you can remove the bot from your server immediately.</p>
+    </section>
+
+    <section class="clause">
+      <h2><span class="num">02</span> Access and Usage Rules</h2>
+      <p>You agree to use <span class="bot-name">Zynrax</span> responsibly. You must strictly follow the Terms of Service of Discord. Spamming commands, bypassing limits, or exploiting bugs is strictly prohibited. You may not decompile or extract the source code or APIs of <span class="bot-name">Zynrax</span>. Violation of these rules will result in a permanent blacklist from all <span class="bot-name">Zynrax</span> services.</p>
+    </section>
+
+    <section class="clause">
+      <h2><span class="num">03</span> Payments and Subscriptions</h2>
+      <p><span class="bot-name">Zynrax</span> offers Premium subscriptions for advanced features. We process all payments securely through Razorpay for INR and UPI transactions, and Cryptomus for Crypto. Premium is activated automatically upon successful payment. All sales are final. We do not provide refunds for active subscriptions or one-time purchases. Any fraudulent chargeback or payment dispute will result in an immediate and permanent ban.</p>
+    </section>
+
+    <section class="clause">
+      <h2><span class="num">04</span> Intellectual Property and Defamation</h2>
+      <p><span class="bot-name">Zynrax</span> takes its brand and intellectual property very seriously. All code, assets, branding, and designs belong exclusively to <span class="bot-name">Zynrax</span>. Copying, stealing, or using our assets without explicit written permission is strictly prohibited. Spreading false information, malicious rumors, or intentionally defaming <span class="bot-name">Zynrax</span> or its developers will not be tolerated. We reserve the right to take strict legal action, including filing lawsuits and issuing DMCA takedowns, against anyone found stealing our intellectual property or engaging in deliberate defamation.</p>
+    </section>
+
+    <section class="clause">
+      <h2><span class="num">05</span> Disclaimer and Limitation of Liability</h2>
+      <p><span class="bot-name">Zynrax</span> is provided as is without any warranties. While <span class="bot-name">Zynrax</span> uses advanced security, no system is completely immune to nuking. We are not responsible for server damage caused by misconfigurations, Discord API downtime, or rogue administrators. <span class="bot-name">Zynrax</span> and its developers are not liable for any data loss, server damage, or interruptions in service.</p>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <div class="footer-row">
+    <span id="footer-copy">© 2026 Bot. All rights reserved.</span>
+    <div class="footer-links">
+      <a href="terms.html">Terms</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="index.html#support" id="footer-support-link">Support Server</a>
+    </div>
+  </div>
+</footer>
+
+<script src="config.js"></script>
+<script>
+  const cfg = window.BOT_CONFIG || {};
+  document.title = `Terms of Service — ${cfg.name || "Bot"}`;
+  document.getElementById('nav-name').textContent = cfg.name || "Bot";
+  document.getElementById('footer-copy').textContent = `© ${new Date().getFullYear()} ${cfg.name || "Bot"}. All rights reserved.`;
+  if (cfg.logo) document.getElementById('nav-logo').src = cfg.logo;
+  if (cfg.supportUrl) {
+    document.getElementById('footer-support-link').href = cfg.supportUrl;
+    document.getElementById('support-link-nav').href = cfg.supportUrl;
+  }
+  if (cfg.inviteUrl) document.getElementById('invite-link-nav').href = cfg.inviteUrl;
+  document.querySelectorAll('.bot-name').forEach(el => el.textContent = cfg.name || "Bot");
+</script>
+
+</body>
+</html>
